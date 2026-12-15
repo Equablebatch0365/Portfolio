@@ -23,6 +23,7 @@ This portfolio website represents my professional identity as a second-year Info
 
 - **HTML5** - Semantic markup for structure
 - **CSS3** - Modern styling with Flexbox and Grid
+- **JavaScript** - Responsive navigation and dynamic footer year
 - **Google Fonts** - Poppins font family for typography
 - **Responsive Design** - Mobile-first approach
 
@@ -119,11 +120,11 @@ Or simply drag and drop `index.html` into your browser.
 
 ## 🎨 Color Palette
 
-- **Primary Dark:** `#1f3d2b` (Dark Green)
-- **Primary Accent:** `#f59e0b` (Amber/Gold)
-- **Background Light:** `#f9fafb` (Off-White)
-- **Text Primary:** `#1f2933` (Dark Gray)
-- **Text Secondary:** `#4b5563` (Medium Gray)
+- **Primary Dark:** `#0b0b0b` (Black)
+- **Primary Accent:** `#dc143c` (Crimson Red)
+- **Background Light:** `#f6f6f6` (Off-White)
+- **Text Primary:** `#111111` (Near Black)
+- **Text Secondary:** `#646464` (Medium Gray)
 
 ## 📱 Responsive Breakpoints
 
