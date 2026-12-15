@@ -213,7 +213,7 @@ nav a:focus-visible {
 
 .skill-strip {
     display: grid;
-    grid-template-columns: repeat(8, auto);
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
     justify-content: space-between;
     gap: 1rem;
     background: var(--amber);

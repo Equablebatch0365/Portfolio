@@ -9,7 +9,7 @@ Visit the live portfolio:  https://mologadi-portfolio.netlify.app/
 
 ## 📋 About
 
-This portfolio website represents my professional identity as a second-year Information Technology student at the Vaal University of Technology. It showcases my technical skills, projects, and career aspirations in software development.
+This portfolio website represents my professional identity as a National Diploma graduate in Information Technology from the Vaal University of Technology. It showcases my technical skills, projects, and career aspirations in software development.
 
 ### Key Features
 
@@ -49,7 +49,7 @@ Portfolio/
 5. **Selected Projects** - Portfolio of work including: 
    - MzanziGrid ZA
    - Weather Forecast Website
-   - Hospital Database System
+   - Tutor Connect ZA
 6. **Contact** - Social links and email
 
 ## 💻 Technical Skills Highlighted
@@ -60,9 +60,12 @@ Portfolio/
 - Responsive Design
 - UI Structuring
 - Visual Basic
+- React
+- TypeScript
+- JavaScript
+- Supabase
+- Vite
 - Git & GitHub
-
-### Currently Learning
 - Java
 - C#
 - Python
@@ -80,10 +83,12 @@ A responsive web application that displays real-time weather information.
 
 **Tech Stack:** HTML • CSS • JavaScript
 
-### [Hospital Database System](https://github.com/Equablebatch0365/Hospital-Data-System)
-A structured database system for managing hospital records.
+### [Tutor Connect ZA](https://github.com/Equablebatch0365/tutor-connectza)
+A South African tutoring platform that connects learners with tutors. It includes subject and province search, verified tutor profiles, session bookings, role-based dashboards, meeting links or WhatsApp details, tutor responses, session reviews, and multilingual support.
 
-**Tech Stack:** SQL • Oracle
+**Live Demo:** https://tutor-connectza.vercel.app
+
+**Tech Stack:** React • TypeScript • Supabase • Vite • Sentry
 
 ## 🚀 Getting Started
 
